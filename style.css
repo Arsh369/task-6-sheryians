@@ -1,0 +1,126 @@
+@import url("https://fonts.cdnfonts.com/css/gilroy-bold");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gilroy-Regular", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.container{
+  padding: 10px;
+}
+
+.card {
+  height: 300px;
+  width: 400px;
+  border-radius: 5px;
+  background-color: chocolate;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.card img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.card .buttom {
+  height: 70px;
+  width: 100%;
+  background: linear-gradient(transparent, black);
+  position: absolute;
+  bottom: -70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+.card:hover .buttom {
+  bottom: 0;
+  transition: all 0.5s ease;
+}
+
+.card .buttom h2 {
+  font-size: 1.4rem;
+  display: -webkit-box;
+  color: white;
+  -webkit-line-clamp: 1; 
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.icons{
+  display: flex;
+  gap: 10px;
+  font-size: 1rem;
+}
+.icons i{
+  cursor: pointer;
+  background-color: white;
+  color: black;
+  padding: 10px;
+  font-weight: 100;
+  border-radius: 50%;
+}
+.desc-container{
+    height: 50px;
+    width: 100%;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.desc-container .desc-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.desc-container img{
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+}
+
+.desc-container .desc-item .reg{
+    text-transform: uppercase;
+    padding: 3px 5px;
+    background-color: #c4c3c1;
+    color: white;
+    border-radius: 4px;
+}
+.desc-container .desc-item .reg:hover{
+    background-color: black;
+}
+.desc-container .desc-item h4{
+    color: black;
+}
+.like-see{
+    display: flex;
+    font-size: 1.3rem;
+    gap: 10px;
+}
+
+.like-see i{
+    color: rgb(172, 170, 170);
+    font-size: 1.3rem;
+}
+
+.like-see i:hover{
+    color: palevioletred;
+}
